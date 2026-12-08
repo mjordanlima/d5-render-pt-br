@@ -1,0 +1,57 @@
+{
+  "camera": {
+    "title": "Ferramenta de câmera avançada beta",
+    "subTitle": "Proporção personalizada e janela picture-in-picture",
+    "introduce": "Suporte a câmeras independentes com proporção personalizada e janelas picture-in-picture."
+  },
+  "clip": {
+    "title": "Ferramentas de corte",
+    "subTitle": "Corte um modelo para ver a estrutura interna",
+    "introduce": "As ferramentas de corte incluem plano de corte e cubo de corte. Elas servem para cortar modelos e visualizar o interior. Você pode colocar até 10 ferramentas de corte em uma cena."
+  },
+  "vr": {
+    "title": "RV beta",
+    "subTitle": "Explore a cena com realidade virtual",
+    "introduce": "Requisito<br><br>Disponível para dispositivos compatíveis com SteamVR."
+  },
+  "picture": {
+    "title": "Renderização avançada de imagens",
+    "subTitle": "Suporte a mais formatos de saída para imagens",
+    "introduce": "Escolha .png .jpg .tga .tif .exr ao renderizar imagens, com seleção de canais habilitada."
+  },
+  "video": {
+    "title": "Renderização avançada de vídeo",
+    "subTitle": "Suporte a sequência de quadros e mais formatos de saída para vídeos",
+    "introduce": "Escolha .mp4 ou .avi ao renderizar vídeos.<br>A sequência de quadros aceita .png e .exr, com seleção de canais habilitada."
+  },
+  "fps": {
+    "title": "Taxa de quadros",
+    "subTitle": "Mais opções de taxa de quadros de vídeo são compatíveis",
+    "introduce": "Escolha entre 24, 25 e 120 quadros por segundo no modo de renderização de vídeo."
+  },
+  "richResolution": {
+    "title": "Renderização de imagem D5 SR beta",
+    "subTitle": "Melhora significativamente a velocidade de renderização de imagens",
+    "introduce": "O D5 SR (D5 Super Resolution) é um algoritmo de upscaling treinado especialmente para o D5 Render, que acelera muito a renderização de imagens estáticas. <br>Observação: ativar o D5 SR pode causar perda de alguns detalhes. O D5 SR será ativado automaticamente quando o tamanho da imagem for ≥ 1440*1440. A exportação em formato exr ainda não é compatível."
+  },
+  "colorGrading": {
+    "title": "Correção de cor",
+    "subTitle": "Controle os valores tonais de diferentes áreas da cena",
+    "introduce": "Controle com precisão sombras, meios-tons, realces, matiz, brilho e saturação no painel Efeito."
+  },
+  "stageLight": {
+    "title": "Luz de palco",
+    "subTitle": "Efeito de luz dinâmico profissional",
+    "introduce": "Barra de navegação - Adicionar luzes - Luz de palco<br>Suporte a gobos personalizados e efeito de neblina (haze)"
+  },
+  "projectionLight": {
+    "title": "Projetor",
+    "subTitle": "Projete vídeos ou imagens",
+    "introduce": "Barra de navegação - Adicionar luzes - Projetor<br/>Formatos de vídeo compatíveis: mp4, avi, wmv<br/>Formatos de imagem compatíveis: jpg, png, bmp"
+  },
+  "projectMerge": {
+    "title": "Mesclar projetos beta",
+    "subTitle": "Trabalho em equipe mais fácil com a mesclagem de vários projetos",
+    "introduce": "Adicione projetos para mesclar e selecione os modelos, luzes e câmeras necessários. Depois de definir o caminho do arquivo de destino, você pode iniciar a mesclagem.<br/><br/>Local<br/><table><tr style=\"vertical-align:top\"><td>&nbsp;1.</td><td>Vá em Página inicial > Recentes e clique no ícone no canto superior direito</td></tr><tr style=\"vertical-align:top\"><td>&nbsp;2.</td><td>Vá em Página inicial > Recentes, clique com o botão direito no projeto e escolha \"Mesclar projeto\"</td></tr><tr><td>&nbsp;3.</td><td>Vá em Menu > Arquivo e selecione Mesclar projeto durante a edição da cena</td></tr></table>"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "teamProject": "Projeto da equipe",
+  "noEnterprise": "A biblioteca de projetos da equipe ainda não foi implantada.",
+  "inwork": "O projeto está em uso e bloqueado.",
+  "template": "Modelo (template)",
+  "linkError": "Sem conexão com a biblioteca da equipe. Entre em contato com o administrador.",
+  "menu": {
+    "open": "Abrir",
+    "editTemplate": "Editar template",
+    "history": "Ver versões anteriores",
+    "readOnlyMode": "Tentar modo somente leitura",
+    "inwork": "Forçar saída do estado de edição",
+    "rename": "Renomear",
+    "copy": "Duplicar",
+    "local": "Abrir local do arquivo",
+    "backup": "Abrir arquivo de backup",
+    "delete": "Excluir",
+    "merge": "Mesclar projeto"
+  },
+  "unlockInfo": {
+    "title": "Tem certeza de que deseja forçar a saída do estado de edição?",
+    "desc": "Certifique-se de que ninguém está editando o arquivo atual; caso contrário, há risco de o arquivo ser arquivado incorretamente.",
+    "confirm": "Confirmar",
+    "cancel": "Cancelar"
+  },
+  "noContent": "Nenhum projeto",
+  "deleteProject": {
+    "title": "Tem certeza de que deseja excluir este item?",
+    "desc": "Confirme a exclusão",
+    "ok": "Confirmar",
+    "no": "Cancelar"
+  },
+  "connectError": {
+    "ERROR_ACCESS_DENIED": "A conta de acesso não tem permissão para o local da pasta compartilhada",
+    "ERROR_BAD_NET_NAME": "O local da pasta de destino é inválido",
+    "ERROR_BAD_USERNAME": "Conta de acesso inválida",
+    "ERROR_INVALID_PASSWORD": "Senha de acesso inválida",
+    "ERROR_NO_NETWORK": "Rede indisponível. Verifique se você está na mesma rede local (LAN)",
+    "ERROR_LOGON_FAILURE": "O nome de usuário ou a senha são inválidos.",
+    "unknownError": "Erro desconhecido"
+  },
+  "networkError": "Falha na conexão de rede",
+  "sortTypeList": {
+    "atoZ": "A-Z",
+    "ztoA": "Z-A",
+    "oldFirst": "Mais antigos primeiro",
+    "newFirst": "Mais recentes primeiro"
+  },
+  "error": "ERRO: ",
+  "newLearn": "Novidades e aprendizado",
+  "deployteamlibrary": "Como implantar a biblioteca da equipe?"
+}

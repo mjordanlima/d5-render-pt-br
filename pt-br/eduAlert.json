@@ -1,0 +1,11 @@
+{
+  "title": "Vincule um dispositivo antes de usar a conta D5 Edu",
+  "subtitle": "Vincule um dispositivo antes de {date}",
+  "warnTitle": "Se nenhum dispositivo for vinculado até essa data, sua conta Edu expirará e voltará para a versão Community.",
+  "warnSubTitle": "Você confirma a vinculação da sua conta Edu a este dispositivo? Não é possível desvincular depois.",
+  "error": "Marque a caixa de aceite do contrato",
+  "readAndAgree": "Li e concordo com o ",
+  "d5eduUser": "Contrato de Licença de Usuário D5 Educação",
+  "no": "Não, sair da conta",
+  "yes": "Sim"
+}

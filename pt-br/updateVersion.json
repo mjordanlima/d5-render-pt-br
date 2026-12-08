@@ -1,0 +1,10 @@
+{
+  "softwareUpdate": "Atualização do software D5 Render",
+  "newVersionTitle": "Nova versão {version} disponível para download",
+  "releaseNotes": "Notas da versão:",
+  "error": "Erro",
+  "failedNotes": "Não foi possível carregar as notas da versão",
+  "reload": "Recarregar",
+  "cancel": "Cancelar",
+  "installUpdates": "Atualizar"
+}

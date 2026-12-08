@@ -1,0 +1,19 @@
+{
+  "channel": "Canais",
+  "channelGraphInfo": {
+    "1": "Máscara do céu",
+    "2": "AO",
+    "3": "ID do material",
+    "4": "Reflexo",
+    "5": "Transparente",
+    "6": "Profundidade Z",
+    "7": "Canal de pós-processamento com IA"
+  },
+  "exr": {
+    "raw": "bruto",
+    "toneMapped": "com mapeamento de tons"
+  },
+  "widget": "Abrir widget",
+  "reset": "Redefinir",
+  "exportCameraPath": "Exportar trajetória de movimento da câmera"
+}

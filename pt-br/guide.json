@@ -1,0 +1,24 @@
+{
+  "beginner": "Guia para iniciantes",
+  "beginnerdes": "Aprenda rapidamente a interface e os recursos.<br>Crie seus trabalhos de forma imersiva, simples, elegante e eficiente.",
+  "beginnerbtn": "Vamos começar",
+  "done": "Pronto!",
+  "donedes": "Crie seu próprio projeto agora",
+  "Tutorial": "Tutorial",
+  "UserManual": "Central de ajuda",
+  "Forum": "Fórum",
+  "notshow": "Não mostrar novamente",
+  "review": "Reveja em Menu → Ajuda → Guia para iniciantes",
+  "skip": "Pular",
+  "previous": "Anterior",
+  "next": "Próximo",
+  "restart": "Reiniciar",
+  "doneBtn": "Concluir",
+  "dlss5": {
+    "title": "O DLSS 5 oferece suporte a resoluções de até 4K",
+    "description": "O DLSS 5 não tem efeito ao renderizar panoramas ou imagens e vídeos acima de 4K. Confira o resultado no render final.",
+    "queueDescription": "O DLSS 5 não terá efeito em algumas das tarefas selecionadas. Confira os resultados nos renders finais.",
+    "learnMore": "Saiba mais",
+    "acknowledge": "Entendi"
+  }
+}

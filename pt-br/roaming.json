@@ -1,0 +1,56 @@
+{
+  "addPosition": "Adicionar posição",
+  "done": "Concluir",
+  "edit": "Editar",
+  "editTour": "Editar tour",
+  "previewTour": "Pré-visualizar tour",
+  "untitled": "Sem título",
+  "delete": "Excluir",
+  "goTo": "Ir para",
+  "setFirst": "Definir como ponto inicial",
+  "setFly": "Exibir posição física",
+  "setFloor": "Exibir posição no solo",
+  "toScene": "Duplicar na lista de cenas",
+  "updateScene": "Atualizar configurações de ambiente",
+  "currentPosition": "Adicionar posição atual",
+  "pastEnv": "Colar configurações de ambiente",
+  "pastLayer": "Colar configurações de visibilidade",
+  "guid": {
+    "howToUse": "Como usar",
+    "ok": "OK",
+    "preview": "Pré-visualizar no tour",
+    "finally": "Etapa final",
+    "step": {
+      "1": "Etapa 1",
+      "2": "Etapa 2",
+      "3": "Etapa 3",
+      "4": "Etapa 4",
+      "5": "Etapa 5",
+      "6": "Etapa 6"
+    },
+    "RoaminWord": {
+      "1": "Clique na viewport para encontrar a vista certa e depois clique em \"+\" para salvá-la.",
+      "2": "Depois de definir as vistas e posições da câmera, clique em \"Concluir\" para entrar no modo Pré-visualização. Clique em \"Editar\" para voltar ao modo de edição a qualquer momento.",
+      "3": "Mantenha pressionado e arraste o botão esquerdo do mouse para ajustar o ângulo de visão. Use {forward},{left},{back},{right} e as teclas Q/E para se mover.",
+      "4": "Depois que a renderização local terminar, você poderá compartilhar o tour online."
+    },
+    "XR": {
+      "1": "Clique em \"+\" para adicionar um template de câmera.",
+      "2": "Clique em qualquer lugar da viewport para definir o ponto focal do template e ajuste as configurações relacionadas na barra lateral direita.",
+      "3": "Clique para entrar no modo Pré-visualização e conferir a vista de cada câmera.",
+      "4": "Clique com o botão esquerdo do mouse ou use [{forward},{left},{back},{right}] para alternar entre as câmeras e pré-visualizar suas vistas.",
+      "5": "Depois que a renderização local terminar, você poderá compartilhar o tour online."
+    },
+    "escKey1": "Pular",
+    "escKey2": "ESC",
+    "end": "Finalizar",
+    "XRWalk": {
+      "1": "Adicione um trajeto de amostragem.",
+      "2": "Clique em Iniciar amostragem para entrar no modo de amostragem.",
+      "3": "Percorra a cena para amostrá-la. A nuvem de pontos mostra a área amostrada. Clique em Parar, acima, para encerrar a amostragem.",
+      "4": "Entre no modo Pré-visualização para revisar o resultado da amostragem.",
+      "5": "Mantenha pressionado o botão esquerdo do mouse para olhar ao redor. Use W, A, S, D, Q e E para se mover.",
+      "6": "Depois de renderizar localmente, você poderá compartilhar o resultado online."
+    }
+  }
+}

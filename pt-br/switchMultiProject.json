@@ -1,0 +1,9 @@
+{
+  "title": "Converter em projeto multieditor",
+  "desc": "Para criar um projeto multieditor, é necessário atribuir worksets a este projeto",
+  "subtitle": "O que é um Workset?",
+  "watchworksetViedo": "Assistir ao tutorial de Workset",
+  "desc1": "Um projeto multieditor é composto por vários worksets que podem ser editados e salvos de forma independente. Abra o arquivo central para editar e redistribuir todos os worksets.",
+  "create": "Atribuir",
+  "cancel": "Cancelar"
+}

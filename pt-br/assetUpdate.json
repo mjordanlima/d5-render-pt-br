@@ -1,0 +1,31 @@
+{
+  "update": "Atualizar assets",
+  "name": "Nome",
+  "assetsUpdate": "Atualização de assets",
+  "desc": "Alguns assets deste projeto precisam ser atualizados",
+  "status": "Status",
+  "delete": "Excluir",
+  "option": "Opção",
+  "retry": "Tentar novamente",
+  "later": "Mais tarde",
+  "done": "Atualizar tudo",
+  "finished": "Concluído",
+  "cancel": "Cancelar",
+  "downloadStatus": {
+    "0": "Pendente",
+    "1": "Concluído com sucesso",
+    "2": "Baixando",
+    "3": "Falhou"
+  },
+  "error": {
+    "networkError": "Erro de rede",
+    "workspaceLimit": "Espaço insuficiente",
+    "assetsError": "Indisponível"
+  },
+  "hide": "Ocultar",
+  "close": "Fechar",
+  "disableShowmsg": "Não exibir ao selecionar modelos desatualizados",
+  "projectUpdateDone": "Nenhum asset deste projeto precisa ser atualizado",
+  "updateFinished": "Todas as atualizações foram concluídas",
+  "updateAction": "Atualizar"
+}

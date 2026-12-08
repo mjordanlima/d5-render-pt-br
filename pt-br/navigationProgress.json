@@ -1,0 +1,24 @@
+{
+  "title": "Sem título",
+  "loading": "Carregando...",
+  "initializing": "Inicializando, aguarde...",
+  "tips": {
+    "0": "Clique com o botão direito no controle deslizante para restaurar o valor padrão",
+    "1": "Pressione a tecla [{SidePanel}] no canto superior esquerdo do teclado para alternar entre os menus da barra lateral direita.",
+    "2": "Use {Forward}{Left}{Back}{Right} para se mover e {Up}{Down} para subir ou descer.",
+    "3": "Atalhos de fontes de luz: \"{PointLight}\" para luz pontual; \"{SpotLight}\" para spot; \"{StripLight}\" para luz em faixa; \"{RectLight}\" para luz retangular; e \"{DiskLight}\" para luz em disco.",
+    "4": "Ative o Seletor de Material e clique em um modelo para editar o material dele. Atalho: \"{MaterialPicker}\".",
+    "5": "Segure \"{SpeedUp}\" para acelerar e \"{SlowDown}\" para desacelerar.",
+    "6": "Alterne rapidamente entre as predefinições de navegação em Navegação > Configurações ou personalize em Preferências > Atalhos.",
+    "7": "Clique em \"Alinhar coordenadas\" para alinhar as coordenadas de vários modelos selecionados.",
+    "8": "Segure \"{MultipleSelection}\" para selecionar vários modelos na cena.",
+    "9": "Ative \"Emissivo\" no Editor de Material para criar efeitos como faixas de luz de forma livre.",
+    "10": "Defina o raio do pincel no máximo para ativar a ferramenta de dispersão (Scatter).",
+    "11": "No modo Pincel, use \"{DecreaseRadius}\" e \"{IncreaseRadius}\" para ajustar o tamanho do pincel.",
+    "12": "Segure \"Shift\" no modo Pincel para restringir a pintura a um material específico.",
+    "13": "Clique duas vezes em um modelo agrupado na cena para selecionar objetos individuais dentro do grupo.",
+    "14": "A chave \"Dinâmico\" no menu Cena > Exibição controla os estados de movimento dos objetos.",
+    "15": "Pressione \"{Preview}\" para iniciar a pré-visualização de renderização.",
+    "16": "Com dificuldades no projeto? Experimente o Design Assistant Toolkit no AI Agent!"
+  }
+}

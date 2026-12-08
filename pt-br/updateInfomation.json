@@ -1,0 +1,15 @@
+{
+  "title": "Atualização",
+  "update": "Atualizar",
+  "noUpdate": "Sem atualizações",
+  "updateTitle": "Atualizar workset",
+  "defaultWorkset": "Workset padrão",
+  "Furniture_Add": "{num} modelos adicionados",
+  "Furniture_Delete": "{num} modelos removidos",
+  "Furniture_Modify": "{num} modelos atualizados",
+  "Scene_Add": "{num} cenas adicionadas",
+  "Scene_Delete": "{num} cenas removidas",
+  "Video_Add": "{num} clipes de vídeo adicionados",
+  "Video_Remove": "{num} clipes de vídeo removidos",
+  "WorkSet_RestoreBackUp": "O workset passou por uma reversão de versão."
+}

@@ -1,0 +1,7 @@
+{
+  "projectEncode": "Configuração de criptografia do projeto",
+  "openEncode": "Ativar criptografia",
+  "encodeDec": "Quando ativada, somente os membros da sua equipe poderão renderizar este projeto.",
+  "belongProject": "O projeto exclusivo pertence a",
+  "projectLock": "Este projeto está bloqueado e só pode ser editado e renderizado ao entrar na conta da equipe."
+}

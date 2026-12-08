@@ -1,0 +1,15 @@
+{
+  "previewTitle": "Pré-visualização de textura contínua",
+  "previewNote": "Visualize ou redefina as bordas para gerar um mapa contínuo (seamless).",
+  "selectHint": "Selecione pelo menos uma borda",
+  "selectedHint": "Bordas {option} contínuas",
+  "horizontal": "horizontais",
+  "vertical": "verticais",
+  "both": "horizontais e verticais",
+  "generated": "Gerado",
+  "generating": "Gerando",
+  "start": "Tornar contínuo",
+  "undo": "Desfazer",
+  "ok": "OK",
+  "analysising": "Análise automática"
+}

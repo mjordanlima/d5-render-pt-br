@@ -1,0 +1,6 @@
+{
+  "title": "Realidade virtual",
+  "connecting": "Procurando o headset (HMD)",
+  "disConnecting": "Nenhum headset (HMD) encontrado",
+  "disConnectingMsg": "Confirme o status da conexão do dispositivo."
+}

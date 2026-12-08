@@ -1,0 +1,22 @@
+{
+  "import": "Importar",
+  "file": "Arquivo",
+  "map": "Mapa",
+  "upload": "Enviar",
+  "search": "Pesquisar",
+  "longitude": "Longitude",
+  "latitude": "Latitude",
+  "widtg": "Largura",
+  "height": "Altura",
+  "building": "Edifício",
+  "road": "Via",
+  "greenland": "Área verde",
+  "water": "Água",
+  "selection": "Seleção",
+  "remove": "Remover",
+  "selectionSize": "Tamanho da seleção",
+  "downloadError": "Erro no download. Tente novamente mais tarde.",
+  "fileMaxSize": "O arquivo excede o limite de 10 MB.",
+  "selectFile": "Selecione arquivos .shp para importar",
+  "satellite": "Satélite"
+}

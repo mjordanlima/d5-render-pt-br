@@ -1,0 +1,16 @@
+{
+  "title": "Abrir projeto multieditor",
+  "desc": "Um workset só pode ser editado por uma pessoa por vez, e selecionar o arquivo central abrirá todos os worksets.",
+  "all": "Arquivo central",
+  "defaultWorkset": "Workset padrão",
+  "projectVersion": "Versão do projeto",
+  "cancel": "Cancelar",
+  "renderOnly": "Modo desempenho",
+  "renderOnlyTips": "No modo desempenho, o D5 carrega apenas o material dos modelos do workset que você abriu. Modelos de fora desse workset serão exibidos como modelos brancos, e modelos de pincel, caminho e personagem, como proxies.",
+  "exitEditworkset": "Saia primeiro do workset em edição",
+  "exitCentral": "Saia primeiro do arquivo central em edição",
+  "open": "Abrir",
+  "unlock": "Forçar saída do estado de edição",
+  "history": "Ver versões anteriores",
+  "hasUpdate": "Atualização disponível"
+}

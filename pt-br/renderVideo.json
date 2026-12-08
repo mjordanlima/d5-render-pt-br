@@ -1,0 +1,128 @@
+{
+  "clips": {
+    "Base": "Clipe",
+    "Title": "Clipes",
+    "None": "Clique em \"+\" para criar um clipe",
+    "operation": {
+      "Render": "Renderizar",
+      "addRenderQue": "Adicionar à fila de renderização",
+      "Rename": "Renomear",
+      "Copy": "Duplicar",
+      "Delete": "Excluir",
+      "addAllRenderQue": "Adicionar todos à fila de renderização",
+      "deleteAllClips": "Excluir todos os clipes",
+      "spanCopy": "Copiar",
+      "spanShear": "Recortar",
+      "Stick": "Colar"
+    },
+    "NewClip": "Novo clipe"
+  },
+  "lens": {
+    "Title": "Câmera",
+    "Shot": "Adicionar câmera",
+    "addView": "Adicionar vista atual",
+    "shotName": "Plano",
+    "operation": {
+      "updateAllParam": "Atualizar todos os parâmetros",
+      "copyParam": "Copiar parâmetros",
+      "pasteParma": "Colar parâmetros",
+      "updateView": "Atualizar vista"
+    },
+    "addQueueTip": "Adicionado à fila de renderização",
+    "compositionNotSupported": "Cenas que usam Photo Matching não podem ser adicionadas a clipes de vídeo."
+  },
+  "exports": {
+    "title": "Exportar",
+    "resolution": {
+      "Title": "Resolução",
+      "List": {
+        "0": "4k",
+        "1": "2K",
+        "2": "1080p",
+        "3": "720p",
+        "4": "480p"
+      }
+    },
+    "format": {
+      "Title": "Formato",
+      "video": "Vídeo",
+      "sequence": "Sequência"
+    },
+    "frameRate": "Taxa de quadros",
+    "frameRange": "Intervalo de quadros",
+    "allFrame": "Todos os quadros",
+    "singleFrame": "Quadro único",
+    "exportCameraPath": "Exportar trajetória de movimento da câmera"
+  },
+  "play": {
+    "addNewShot": "Adicionar novo plano",
+    "current": "Vista atual",
+    "selectedCamera": "Câmera selecionada"
+  },
+  "hoverTip": {
+    "AddClip": "Criar clipe",
+    "more": "Mais",
+    "Render": "Renderizar",
+    "Queue": "Adicionar à fila de renderização",
+    "BanAO": "A renderização de canais não é compatível quando o modo AO está ativado",
+    "banMaterialId": "A renderização do canal de ID do material não é compatível quando o modo de contorno está ativado",
+    "createShot": " Criar plano",
+    "play": "Reproduzir",
+    "pause": "Pausar",
+    "previous": "Anterior",
+    "next": "Próximo",
+    "forward": "Avançar",
+    "backward": "Retroceder",
+    "start": "Início",
+    "end": "Fim",
+    "switchView": "Alternar vista",
+    "notEditable": "Modelos (templates) não permitem adicionar vistas",
+    "notEditableCam": "Câmeras DCC não permitem adicionar vistas",
+    "notsupportchange": "Câmeras DCC não permitem alterar a duração",
+    "changePreivew": "Congelar perspectiva"
+  },
+  "lensTips": {
+    "0": "Clique em 'Adicionar vista atual' para iniciar um plano.  [ Alt + C ]",
+    "1": "Depois de navegar, passe o mouse sobre a vista adicionada e continue adicionando a vista anterior/seguinte",
+    "2": "Clique no menu suspenso",
+    "3": "para criar vários planos",
+    "4": "[ Alt + roda do mouse ]  Zoom na linha do tempo"
+  },
+  "hanletips": "Esta operação não pode ser desfeita",
+  "confirmDel": "Excluir",
+  "confirmUse": "Aplicar",
+  "openWidget": "Abrir widget",
+  "reset": "Redefinir",
+  "animation": {
+    "rangeSet": "Cortar",
+    "rangeReset": "Restaurar",
+    "done": "Concluir"
+  },
+  "animationTemplate": {
+    "fall": "Queda",
+    "rise": "Subida",
+    "groundRise": "Emergir",
+    "groundDrop": "Submergir",
+    "popIn": "Surgir",
+    "popOut": "Desaparecer",
+    "flyIn": "Entrada voando",
+    "flyOut": "Saída voando",
+    "implode": "Implodir",
+    "explode": "Explodir"
+  },
+  "previewMode": "Reprodução com câmera livre",
+  "previewModedesc": "Saia para renderizar o vídeo",
+  "exit": "Sair",
+  "watermark": {
+    "marker": "Marca d'água",
+    "show": "Mostrar",
+    "scale": "Escala",
+    "postion": "Posição",
+    "pattern": "Tela cheia",
+    "uploadTips": "Marca d'água da equipe",
+    "uploadYouTeamMark": "Os administradores podem enviar marcas d'água no painel da equipe.",
+    "hoverTips": "Atualizar marca d'água"
+  },
+  "isRefreshShot": "Confirmar a atualização do plano inteiro?",
+  "update": "Atualizar"
+}

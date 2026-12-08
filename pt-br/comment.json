@@ -1,0 +1,22 @@
+{
+  "title": "Comentário",
+  "replies": "Respostas",
+  "listEmpty": "Clique em \"+\" para adicionar comentários",
+  "reply": "Responder",
+  "edit": "Editar",
+  "delete": "Excluir",
+  "addReply": "Adicionar resposta",
+  "inputPlaceholder": "Adicione um comentário aqui. Máximo de 500 caracteres.",
+  "textLink": "link de texto",
+  "imageExceeds20": "A imagem excede 20 MB",
+  "createNewComment": "Adicionar um novo comentário",
+  "closeComment": "Fechar",
+  "notice": "\"Enter\" salva o comentário / \"Esc\" cancela o comentário",
+  "deleteComment": {
+    "title": "Confirmar exclusão?",
+    "desc": "Confirme a exclusão",
+    "ok": "Sim",
+    "no": "Cancelar"
+  },
+  "download": "Baixar"
+}

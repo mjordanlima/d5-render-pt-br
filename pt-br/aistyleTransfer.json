@@ -1,0 +1,23 @@
+{
+  "title": "Correspondência de atmosfera com IA",
+  "imgError": "Envie uma imagem válida.",
+  "uploaddesc": "Envie uma imagem de referência com a atmosfera que você procura e obtenha rapidamente o ambiente e os efeitos ideais para a sua cena",
+  "uploadImg": "Enviar imagem de referência",
+  "chooseScene": "Escolha uma cena ou capture uma vista",
+  "currentView": "Vista atual",
+  "sceneName": "Nome da cena",
+  "snapCurView": "Capturar vista atual",
+  "generation": "Gerar",
+  "generationAgain": "Gerar novamente",
+  "applyResult": "Aplique o resultado ou gere um novo",
+  "apply": "Aplicar",
+  "gennerated": "Gerado",
+  "description": "Crie rapidamente uma atmosfera ideal a partir das imagens desejadas ou de cenas de exemplo.",
+  "referenceImg": "Imagem de referência",
+  "chooseOrUplaod": "Escolha entre nossos exemplos ou envie uma referência.",
+  "aiStrength": "Intensidade",
+  "reset": "Redefinir",
+  "downloading": "Baixando HDRI",
+  "random": "Imagens aleatórias",
+  "exeError": "Erro do sistema"
+}

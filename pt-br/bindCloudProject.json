@@ -1,0 +1,14 @@
+{
+  "windowtitle": "Projeto na nuvem",
+  "infotitle": "Antes de usar o recurso de nuvem, é necessário vincular o projeto.",
+  "bindtitle": "Projeto vinculado",
+  "desc": "Depois de vincular o projeto, você poderá usar recursos como comentários, acompanhamento e atualizações na nuvem.",
+  "ratio1": "Vincular um novo projeto",
+  "ratio2": "Vincular um projeto existente",
+  "newProjectName": "Nome do novo projeto",
+  "selectProject": "Selecione o item de vínculo",
+  "cancelBind": "Desvincular",
+  "unbinddesc": "Se você remover o vínculo, perderá o acesso a alguns recursos, como comentários, e não receberá atualizações da nuvem.",
+  "bind": "Vincular",
+  "cancel": "Cancelar"
+}

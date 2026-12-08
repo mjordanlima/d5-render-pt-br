@@ -1,0 +1,23 @@
+{
+  "cameraExportTitle": "Renderização da imagem em andamento",
+  "panoramaGenerationTitle": "Renderização do panorama em andamento",
+  "panoramaDoneTitle": "Renderização concluída",
+  "photographDoneTitle": "Renderização concluída",
+  "videoExportTitle": "Renderização do vídeo em andamento",
+  "videoExportCompeleted": "Renderização concluída",
+  "remainingTime": "Tempo restante estimado:",
+  "totalTime": "Tempo total",
+  "calculating": "Calculando",
+  "exporting": "Exportando",
+  "openFolder": "Abrir pasta",
+  "loading": "Carregando...",
+  "saving": "Salvando projeto",
+  "aIApply": "O estilo está sendo migrado.",
+  "pathTransport": "migrando",
+  "pathTransportEnd": "Aguarde enquanto o cache é limpo",
+  "convertingProject": "Convertendo projeto",
+  "preparingWorkspace": "Os dados do workspace estão sendo atualizados. Aguarde um momento.",
+  "richResolutionExport": "Gerando imagem em super-resolução. Aguarde.",
+  "aiUpscale": "Pós-processamento com IA",
+  "aiOperating": "Operação de IA em andamento..."
+}
